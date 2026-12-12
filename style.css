@@ -6,3 +6,11 @@ body {
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
 }
+
+#pulsante-ciao {
+  background-color: purple; /* colore viola del pulsante */
+  color: white;             /* colore leggibile del testo */
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+}
